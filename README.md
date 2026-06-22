@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m currently an undergraduate student in the major of electronics and communication technology engineering.<br>I work in the field of teaching electronics for students.<br>I work as a part time software app and app developer.<br>I’m currently learning major programing languages as python and c and dart<br>Fun fact i started in the field of programing at the age of 9 and have been in the field since then.<br>
+I’m currently an undergraduate student in the major of Mechatronics engineering.<br>I work in the field of teaching electronics for students.<br>I work as a part time software app and app developer.<br>I’m currently learning major programing languages as python and c and dart<br>Fun fact i started in the field of programing at the age of 9 and have been in the field since then.<br>
 
 
 ## 🌐 Socials:
